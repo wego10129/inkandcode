@@ -1,0 +1,20 @@
+[
+  {
+    "phaseId": 1,
+    "phaseTitle": "階段一：名字（暫定）",
+    "weeks": [],
+    "summary": "從自己的名字開始，聊字義與期待。"
+  },
+  {
+    "phaseId": 2,
+    "phaseTitle": "階段二：字的來歷（暫定）",
+    "weeks": [],
+    "summary": "從故事走進字的源頭。"
+  },
+  {
+    "phaseId": 3,
+    "phaseTitle": "階段三：把字送出去（暫定）",
+    "weeks": [],
+    "summary": "挑一個字送給別人，說說為什麼。"
+  }
+]

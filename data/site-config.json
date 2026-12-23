@@ -1,0 +1,55 @@
+{
+  "siteTitle": "文字與程式之間",
+  "subtitle": "冠逸老師的教學實驗室",
+  "roleTag": "資訊組長 × 國小高年級導師：試著用程式與 AI，幫語文課省下力氣、留住思考。",
+  "navModules": [
+    {
+      "id": "home",
+      "label": "首頁",
+      "href": "index.html",
+      "visible": true,
+      "order": 1
+    },
+    {
+      "id": "lab",
+      "label": "教學實驗室",
+      "href": "lab.html",
+      "visible": true,
+      "order": 2
+    },
+    {
+      "id": "tools",
+      "label": "工具與方法",
+      "href": "tools.html",
+      "visible": true,
+      "order": 3
+    },
+    {
+      "id": "notes",
+      "label": "專欄筆記",
+      "href": "notes.html",
+      "visible": true,
+      "order": 4
+    }
+  ],
+  "tools": [
+    {
+      "id": "relay",
+      "name": "作文中繼站",
+      "summary": "老師微幅改稿，畫面自動標出紅綠修改處，讓學生看見自己的文章怎麼變好。",
+      "category": "寫作",
+      "url": "",
+      "status": "試用中",
+      "visible": true
+    },
+    {
+      "id": "ammo",
+      "name": "寫作彈藥庫",
+      "summary": "名言佳句抽卡與可列印的寫作素材。",
+      "category": "寫作",
+      "url": "",
+      "status": "規劃中",
+      "visible": true
+    }
+  ]
+}

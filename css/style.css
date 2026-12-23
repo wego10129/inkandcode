@@ -20,7 +20,7 @@ section { margin-top: 3rem; }
 .grid > .box:nth-child(3n), #syllabus > li:nth-child(3n) { --tint: #e8a87c; }
 #syllabus { list-style: none; overflow-x: clip; }
 #syllabus > li { display: grid; gap: .75rem; align-items: center; margin-top: 2.5rem; }
-#syllabus img { width: 100%; height: auto; border-radius: 16px; }
+#syllabus img { width: 100%; height: auto; }
 .reveal { transition: opacity .7s, transform .7s cubic-bezier(.2, 1.4, .4, 1); }
 .wait { opacity: 0; transform: translateY(2rem) scale(.94); }
 #syllabus .wait:nth-child(odd) { transform: translateX(-4rem); }
@@ -46,7 +46,7 @@ h2::after { content: ''; display: block; width: 7rem; height: .7rem; background:
 .icon { width: 3rem; fill: none; stroke: var(--red); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
 /* 手機：插圖縮成小圖，左右交錯放在字旁，少滑很多 */
 @media (max-width: 39.99rem) {
-  #syllabus > li { display: flow-root; margin-top: 1.25rem; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1rem; }
+  #syllabus > li { display: flow-root; margin-top: 1.25rem; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 1rem; }
   #syllabus > li > .box { background: none; border: 0; padding: 0; }
   #syllabus img { float: right; width: 7rem; margin: 0 0 .5rem .75rem; border-radius: 10px; }
   #syllabus > li:nth-child(even) img { float: left; margin: 0 .75rem .5rem 0; }

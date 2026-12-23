@@ -4,71 +4,71 @@
     "phaseTitle": "第 1–2 週｜我的名字",
     "texts": "《我的名字克麗桑絲美美菊花》《名字罐子》",
     "summary": "聊聊自己的名字是怎麼來的。共讀和名字有關的文本，聽聽故事裡的主角怎麼看待自己的名字。",
-    "image": "images/units/1.svg",
-    "imageAlt": "名牌和裝著紙條的玻璃罐"
+    "image": "images/units/w01-02-jar.jpg",
+    "imageAlt": "裝滿摺紙條的玻璃罐"
   },
   {
     "phaseId": 2,
     "phaseTitle": "第 3–4 週｜名字背後的意涵",
     "texts": "",
     "summary": "認識名字的來源和背後的文化習俗。家人怎麼幫自己取名？如果問 AI，它會怎麼解釋？比比看誰說得比較貼近自己。",
-    "image": "images/units/2.svg",
-    "imageAlt": "放大鏡照著名字卡，卡片下長出樹根"
+    "image": "images/units/w03-04-magnifier.jpg",
+    "imageAlt": "放大鏡照著一張橘色紙卡"
   },
   {
     "phaseId": 3,
     "phaseTitle": "第 5–6 週｜名字的魔力",
     "texts": "《神隱少女》《西遊記》",
     "summary": "為什麼湯婆婆要搶走名字？為什麼喊一聲名字就會被收進葫蘆裡？透過電影和東西方故事，聊聊名字為什麼這麼有力量。",
-    "image": "images/units/3.svg",
-    "imageAlt": "名字從紙張上飛起來"
+    "image": "images/units/w05-06-gourd.jpg",
+    "imageAlt": "繫著繩子的葫蘆"
   },
   {
     "phaseId": 4,
     "phaseTitle": "第 7 週｜綽號的文化",
     "texts": "",
     "summary": "聊聊取綽號的經驗，想想哪些是親切的暱稱、哪些會讓人不舒服，一起找出相處的界線。",
-    "image": "images/units/4.svg",
-    "imageAlt": "兩個對話框，一個是愛心、一個是皺眉"
+    "image": "images/units/w07-bubbles.jpg",
+    "imageAlt": "笑臉和難過臉的兩個對話框"
   },
   {
     "phaseId": 5,
     "phaseTitle": "第 8 週｜誰決定了名字？",
     "texts": "《我們叫它粉靈豆》",
     "summary": "看主角怎麼幫「筆」取新名字，也試著幫教室裡的物品取名，再和 AI 取的比比看哪個比較受歡迎。",
-    "image": "images/units/5.svg",
-    "imageAlt": "一枝筆掛著空白名牌，旁邊有問號"
+    "image": "images/units/w08-pen.jpg",
+    "imageAlt": "掛著空白名牌的鋼筆"
   },
   {
     "phaseId": 6,
     "phaseTitle": "第 9–11 週｜從「名」到「字」",
     "texts": "《字的傳奇》",
     "summary": "古人為什麼除了「名」還要取「字」？從奇幻故事認識漢字的趣味，如果是AI，會怎麼解釋「字」呢？",
-    "image": "images/units/6.svg",
-    "imageAlt": "「名」字沿著箭頭走向「字」字"
+    "image": "images/units/w09-11-bamboo.jpg",
+    "imageAlt": "綁著緞帶的竹簡"
   },
   {
     "phaseId": 7,
     "phaseTitle": "第 12 週｜生活裡的文字故事",
     "texts": "《認得幾個字》",
     "summary": "字的定義是誰決定的？大人和小孩看到同一個字，會有什麼不同的想法呢？",
-    "image": "images/units/7.svg",
-    "imageAlt": "大人和小孩看著同一個字，想法不同"
+    "image": "images/units/w12-dictionary.jpg",
+    "imageAlt": "夾著書籤帶的翻開字典"
   },
   {
     "phaseId": 8,
     "phaseTitle": "第 13 週｜秘密的文字力量",
     "texts": "女書相關介紹",
     "summary": "認識歷史上專屬於女性的秘密文字「女書」，了解以前的人怎麼用文字抒發心情。",
-    "image": "images/units/8.svg",
-    "imageAlt": "寫著細長筆畫的摺扇"
+    "image": "images/units/w13-fan.jpg",
+    "imageAlt": "繫著流蘇的摺扇"
   },
   {
     "phaseId": 9,
     "phaseTitle": "第 14–17 週｜送給自己或他人的一個字",
     "texts": "創作與分享",
     "summary": "在學期的尾聲，送字給自己、給他人，說說文字對你來說，是不是產生新的意義呢？",
-    "image": "images/units/9.svg",
-    "imageAlt": "寫著「字」的祝福卡片和緞帶"
+    "image": "images/units/w14-17-card.jpg",
+    "imageAlt": "綁著緞帶的信封"
   }
 ]

@@ -51,6 +51,18 @@ try {
 }
 keepWords(document.body);
 
+// 背景散字：每次開啟隨機排列；固定在畫面後方，不增加捲動長度。
+const back = el('div', { className: 'chars', ariaHidden: 'true' });
+const chars = [...'名字讀聊想文學書詩話句筆墨問思夢心聲風月山海花雨星光ㄇㄧㄥㄗ'];
+for (let i = 0; i < 48; i += 1) {
+  const span = el('span', { textContent: chars[Math.floor(Math.random() * chars.length)] });
+  // 8×6 格內各放一字，避免擠成一團
+  span.style.cssText = `left:${(i % 6 + Math.random() * .7) * 16.6}%;top:${(Math.floor(i / 6) + Math.random() * .7) * 12.5}%;`
+    + `font-size:${1.2 + Math.random() * 2}rem;rotate:${Math.random() * 50 - 25}deg`;
+  back.append(span);
+}
+document.body.prepend(back);
+
 // Slide content in from the sides; without motion or JS it is simply there.
 if (window.IntersectionObserver && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const observer = new IntersectionObserver((entries) => entries.forEach((e) => {
@@ -58,7 +70,7 @@ if (window.IntersectionObserver && !matchMedia('(prefers-reduced-motion: reduce)
     e.target.classList.remove('wait');
     observer.unobserve(e.target);
   }), { rootMargin: '0px 0px -8% 0px' });
-  document.querySelectorAll('#syllabus > li, section .grid > .box').forEach((n) => {
+  document.querySelectorAll('#syllabus > li, section .grid > .box, .ideas > li').forEach((n) => {
     n.classList.add('reveal', 'wait');
     observer.observe(n);
   });

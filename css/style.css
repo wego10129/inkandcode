@@ -29,7 +29,31 @@ section { margin-top: 3rem; }
 .books { font-weight: 700; margin-bottom: .25rem; }
 .box ul { padding-left: 1.2rem; }
 footer { border-top: 1px solid var(--line); margin-top: 3rem; }
+.chars { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; font-family: 'LXGW WenKai TC', serif; color: var(--ink); opacity: .09; }
+.chars span { position: absolute; }
+h2::after { content: ''; display: block; width: 7rem; height: .7rem; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 112 11'%3E%3Cpath d='M3 8C30 3 70 2 109 4' fill='none' stroke='%23e8a87c' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat; }
+.wave { display: block; width: 100%; height: 1.5rem; margin-top: 3rem; fill: none; stroke: var(--line); stroke-width: 2; }
+.drop { width: 4rem; margin-top: .75rem; fill: #7d9aa0; }
+.drop circle { fill: var(--card); }
+.drop .smile { fill: none; stroke: var(--card); stroke-width: 3; stroke-linecap: round; }
+@media (prefers-reduced-motion: no-preference) { .drop { animation: bob 2.4s ease-in-out infinite alternate; } }
+@keyframes bob { to { transform: translateY(-.5rem) rotate(4deg); } }
+.ideas { list-style: none; display: grid; gap: 2.5rem; padding: 1rem 0; }
+.ideas li { display: grid; grid-template-columns: auto 1fr; gap: 1.25rem; align-items: center; }
+.ideas h3 { font-size: 4.5rem; line-height: 1; color: var(--red); }
+.ideas p { font-size: 1.25rem; }
+.icon { width: 3rem; fill: none; stroke: var(--red); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+/* 手機：插圖縮成小圖，左右交錯放在字旁，少滑很多 */
+@media (max-width: 39.99rem) {
+  #syllabus > li { display: flow-root; margin-top: 1.25rem; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1rem; }
+  #syllabus > li > .box { background: none; border: 0; padding: 0; }
+  #syllabus img { float: right; width: 7rem; margin: 0 0 .5rem .75rem; border-radius: 10px; }
+  #syllabus > li:nth-child(even) img { float: left; margin: 0 .75rem .5rem 0; }
+}
 @media (min-width: 40rem) {
+  .ideas { grid-template-columns: repeat(3, 1fr); }
+  .ideas li { display: block; text-align: center; }
+  .ideas h3 { margin-bottom: 1rem; }
   .two { grid-template-columns: 1fr 1fr; }
   .three { grid-template-columns: repeat(3, 1fr); }
   #syllabus > li { grid-template-columns: 1fr 1fr; gap: 2.5rem; }

@@ -31,7 +31,7 @@ const server = http.createServer((req, res) => {
         split: [...document.querySelectorAll('.w')].filter((w) => w.getClientRects().length > 1).map((w) => w.textContent),
         orphan: [...document.querySelectorAll('.w')].filter((w) => /^[，。？！：、；）」』》]/.test(w.textContent)).map((w) => w.textContent),
         shown: [...document.querySelectorAll('#syllabus > li')].filter((li) => li.checkVisibility({ opacityProperty: true })).length,
-        stacked: [...document.querySelectorAll('#syllabus > li')].every((li) => li.querySelector('img').getBoundingClientRect().bottom <= li.querySelector('.box').getBoundingClientRect().top),
+        small: [...document.querySelectorAll('#syllabus > li')].every((li) => li.querySelector('img').offsetWidth <= innerWidth * .4),
         sides: [...document.querySelectorAll('#syllabus > li')].map((li) => (li.querySelector('img').offsetLeft > li.querySelector('.box').offsetLeft ? '右' : '左')).join(''),
         noAlt: [...document.images].filter((i) => !i.alt).length,
         hidden: document.querySelectorAll('dialog, details').length,
@@ -44,7 +44,7 @@ const server = http.createServer((req, res) => {
       assert.strictEqual(r.hidden, 0, '不用彈窗或收合，內容直接看得到');
       assert.strictEqual(r.moving, 0, '開啟「減少動態」時不可有動畫');
       assert.strictEqual(r.noAlt, 0, '圖片缺替代文字');
-      if (width < 640) assert(r.stacked, `${width}px：手機要圖在上、字在下`);
+      if (width < 640) assert(r.small, `${width}px：手機插圖太大`);
       else assert.strictEqual(r.sides, '右左右左右左右左右', `${width}px：圖文要左右交錯`);
       await page.emulateMedia({ reducedMotion: 'no-preference' });
       await page.reload();

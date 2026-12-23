@@ -43,8 +43,7 @@ const renderers = {
     el('li', { className: 'reveal' }, meta(s.step, s.tag), el('h2', { textContent: s.title }),
       el('p', { className: 'problem', textContent: s.problem }), el('p', { className: 'fix', textContent: s.solution })))),
   tools: async (box) => box.append(...(await load('site-config')).tools.filter((t) => t.visible).map((t) =>
-    el('li', { className: 'card' }, meta(t.category, t.status), el('h2', { textContent: t.name }), el('p', { textContent: t.summary }),
-      httpsOnly(t.url) && el('a', { href: t.url, target: '_blank', rel: 'noopener', textContent: '開啟工具' })))),
+    el('li', { className: 'card' }, meta(t.category, t.status), el('h2', { textContent: t.name }), el('p', { textContent: t.summary })))),
   notes: async (box) => {
     const notes = (await load('notes')).filter((n) => n.visible);
     const note = notes.find((n) => n.slug === new URLSearchParams(location.search).get('slug'));

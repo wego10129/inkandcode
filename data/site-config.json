@@ -32,24 +32,5 @@
       "order": 4
     }
   ],
-  "tools": [
-    {
-      "id": "relay",
-      "name": "作文中繼站",
-      "summary": "老師微幅改稿，畫面自動標出紅綠修改處，讓學生看見自己的文章怎麼變好。",
-      "category": "寫作",
-      "url": "",
-      "status": "試用中",
-      "visible": true
-    },
-    {
-      "id": "ammo",
-      "name": "寫作彈藥庫",
-      "summary": "名言佳句抽卡與可列印的寫作素材。",
-      "category": "寫作",
-      "url": "",
-      "status": "規劃中",
-      "visible": true
-    }
-  ]
+  "tools": []
 }

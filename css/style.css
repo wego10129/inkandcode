@@ -19,7 +19,6 @@ button { font: inherit; background: var(--card); color: var(--ink); border: 1px 
 #menu a { display: block; padding: .6rem 0; color: var(--ink); text-decoration: none; }
 #menu [aria-current] { color: var(--green); font-weight: 700; }
 section { margin: 3.5rem 0; }
-del { color: var(--red); display: block; width: fit-content; }
 ins { color: var(--green); text-decoration-thickness: 3px; text-underline-offset: .3em; }
 .hero { margin-top: 1rem; }
 .tag, .meta, .note, small { color: var(--soft); font-size: .95rem; }

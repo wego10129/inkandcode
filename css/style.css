@@ -2,7 +2,7 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { background: var(--paper); color: var(--ink); font: 1.0625rem/1.8 'Noto Sans TC', sans-serif; line-break: strict; overflow-wrap: break-word; }
 h1, h2, h3 { font-family: 'LXGW WenKai TC', serif; line-height: 1.4; }
-h1 { font-size: clamp(2.4rem, 11vw, 4rem); }
+h1 { font-size: clamp(2.2rem, 10.5vw, 4rem); }
 h2 { font-size: 1.6rem; margin-bottom: .75rem; }
 h3 { font-size: 1.35rem; margin-bottom: .25rem; }
 .w { white-space: nowrap; }
@@ -12,7 +12,7 @@ main, footer { max-width: 72rem; margin: 0 auto; padding: 1.25rem; }
 section { margin-top: 3rem; }
 .hero { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
 .lead { font: 700 1.6rem 'LXGW WenKai TC', serif; }
-.seal { width: min(36vw, 18rem); height: auto; flex: none; }
+.seal { width: min(29vw, 18rem); height: auto; flex: none; }
 .meta, footer { color: var(--soft); font-size: .95rem; }
 .grid { display: grid; gap: 1rem; list-style: none; }
 .box { background: var(--card); border: 1px solid var(--line); border-top: .6rem solid var(--tint, #a9cbb6); border-radius: 12px; padding: 1rem 1.25rem; }

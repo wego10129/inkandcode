@@ -1,6 +1,7 @@
 # 文學實驗室
 
 單頁靜態網站（GitHub Pages）。課表改 `data/syllabus-litlab.json`，其他文字改 `index.html`。
+主題插圖在 `images/units/`，換圖就蓋掉同名檔（或改 JSON 的 `image`、`imageAlt`）。
 推送前執行 `node check.js`（需要 Playwright）。本機預覽：`python3 -m http.server`，再開 http://localhost:8000
 
 ## 這是公開 repo

@@ -37,15 +37,30 @@ try {
   if (!res.ok) throw new Error(`syllabus: ${res.status}`);
   list.append(...(await res.json()).map((p) => {
     const [weeks, theme] = p.phaseTitle.split('｜');
-    return el('li', { className: 'box' },
-      el('p', { className: 'weeks', textContent: weeks }),
-      el('h3', { textContent: theme }),
-      p.texts && el('p', { className: 'books', textContent: p.texts }),
-      el('p', { textContent: p.summary }));
+    return el('li', {},
+      el('img', { src: p.image, alt: p.imageAlt, width: 400, height: 300 }),
+      el('div', { className: 'box' },
+        el('p', { className: 'weeks', textContent: weeks }),
+        el('h3', { textContent: theme }),
+        p.texts && el('p', { className: 'books', textContent: p.texts }),
+        el('p', { textContent: p.summary })));
   }));
 } catch (error) {
   console.error(error);
   list.after(el('p', { textContent: '課表暫時載入不了，請重新整理頁面。' }));
 }
 keepWords(document.body);
+
+// Slide content in from the sides; without motion or JS it is simply there.
+if (window.IntersectionObserver && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const observer = new IntersectionObserver((entries) => entries.forEach((e) => {
+    if (!e.isIntersecting) return;
+    e.target.classList.remove('wait');
+    observer.unobserve(e.target);
+  }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('#syllabus > li, section .grid > .box').forEach((n) => {
+    n.classList.add('reveal', 'wait');
+    observer.observe(n);
+  });
+}
 document.body.dataset.ready = '';

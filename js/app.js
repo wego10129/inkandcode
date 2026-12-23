@@ -34,8 +34,8 @@ const renderers = {
   publications: async (box) => box.append(...(await load('profile')).publicationsAndTalks.map((x) =>
     el('li', { className: 'card' }, meta(x.year, x.category, x.status), el('h3', { textContent: x.title }), el('p', { textContent: x.note })))),
   syllabus: async (box) => box.append(...(await load('syllabus-litlab')).map((p) =>
-    el('details', {}, el('summary', { textContent: p.phaseTitle }), el('p', { textContent: p.summary }),
-      ...p.weeks.map((w) => el('p', { textContent: `第 ${w.week} 週｜${w.theme}` }))))),
+    el('details', {}, el('summary', { textContent: p.phaseTitle }), p.texts && meta(p.texts),
+      el('p', { textContent: p.summary })))),
   logs: async (box) => box.append(...(await load('class-logs'))
     .filter((l) => l.project === box.dataset.project && l.consentChecked === true && l.visible === true)
     .map(logCard)),
@@ -87,7 +87,7 @@ function keepWords(root) {
     let opening = '';
     for (const { segment } of segmenter.segment(node.data)) {
       if (/^[（「『《]+$/.test(segment)) opening += segment;
-      else if (/^[，。？！：、；）」』》]+$/.test(segment) && words.length) words[words.length - 1] += segment;
+      else if (/^[，。？！：、；）」』》—]+$/.test(segment) && words.length) words[words.length - 1] += segment;
       else { words.push(opening + segment); opening = ''; }
     }
     if (opening) words.push(opening);
